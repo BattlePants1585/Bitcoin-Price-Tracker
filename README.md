@@ -1,4 +1,7 @@
-# Live Bitcoin Price Tracker
+Name: Hunter Fuzetto
+
+
+#Live Bitcoin Price Tracker
 
 ## Project Overview
 This project was created for CS 3080 Python Programming at the University of Colorado Colorado Springs.
